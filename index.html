@@ -19,6 +19,7 @@ article{display:grid;grid-template-columns:40% 60%;overflow:hidden;align-items:c
 .preview{padding:6% 6% 6% 0}.preview img{width:100%;display:block;border-radius:12px;box-shadow:0 12px 30px #34201633}
 footer{margin:42px 0;gap:12px 22px}footer span{font-weight:bold;margin-right:auto}
 @media(max-width:850px){article{grid-template-columns:100%}.preview{padding:0 24px 24px}.title img{width:52px}nav{gap:12px;font-size:14px}.brand{font-size:19px}.bar span{font-size:11px}}
+.highlights{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:48px 0}.highlights a:hover{text-decoration:none}.highlights a:hover h2{color:#ff877e}.highlights h2{margin:0;letter-spacing:-.035em;font-size:clamp(25px,3vw,36px)}.highlights p{font-size:17px;color:#c5c4c9;margin:8px 0 24px}.highlights img{width:100%;max-width:450px;border-radius:14px}@media(max-width:680px){.highlights{grid-template-columns:1fr;gap:32px}}
 </style></head>
 <body>
 <nav><a class="brand" href="/"><i class="mark"></i>ClunkyLab</a><a href="#products">Products</a><a href="mailto:support@clunkylab.com">Contact</a></nav>
@@ -26,8 +27,12 @@ footer{margin:42px 0;gap:12px 22px}footer span{font-weight:bold;margin-right:aut
 <p>We’re an independent software studio building Mac apps that give you control over what you create and what you share.</p></header>
 <section id="products"><div class="bar"><h2>Products</h2><span>Flagship for Mac</span></div>
 <article><div class="copy"><div class="title"><img src="icon.png" alt=""><h3>CurtainCut</h3></div>
-<p>Record your screen while keeping private windows and chat pings out of the video. Trim the take, add captions, and cut it into short clips right on your Mac.</p>
+<p>Choose which windows people see and which apps they hear. AI Shorts finds stories in the transcript and turns them into editable clips on your Mac.</p>
 <a class="cta" href="curtaincut.html">Explore CurtainCut →</a><small>Coming soon · $29 once</small></div>
-<a class="preview" href="curtaincut.html"><img src="editor1.jpg" width="1860" style="height:auto" alt="Explore the CurtainCut editor and timeline"></a></article></section></main>
+<a class="preview" href="curtaincut.html"><img src="editor1.jpg" width="1860" style="height:auto" alt="Explore the CurtainCut editor and timeline"></a></article>
+<div class="highlights">
+<a href="curtaincut.html#shorts"><h2>AI Shorts →</h2><p>Describe a moment or let CurtainCut suggest one. Edit by transcript, reframe each shot and add captions.</p><img src="words.png" alt="Shorts transcript editing controls"></a>
+<a href="curtaincut.html#privacy"><h2>Selective recording →</h2><p>Hide private windows, leave out desktop clutter and adjust each app’s volume independently.</p><img src="select.png" alt="Desktop files hidden in the recording mixer"></a>
+</div></section></main>
 <footer><span>ClunkyLab</span><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a><a href="privacy.html">Privacy</a><a href="mailto:support@clunkylab.com">support@clunkylab.com</a><a href="licenses.txt">Open source licences</a><a href="source/ffmpeg-8.0.1.tar.xz">FFmpeg source</a></footer>
 </body></html>
