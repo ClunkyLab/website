@@ -64,12 +64,13 @@ footer{padding:30px max(5vw,18px);font-size:15px;color:var(--soft);display:flex;
 nav{flex-wrap:wrap;gap:15px}nav b{flex-wrap:wrap}nav b img{width:28px}
 @media(max-width:820px){.flow,.feature{grid-template-columns:1fr;gap:22px}.flow img,.feature img{max-width:480px}.flow a:first-of-type img{max-width:250px}.top>img{width:86px}.top{gap:18px}.timeline{display:block;overflow:auto}.timeline img{max-width:none;width:820px}}
 @media(max-width:560px){nav b{width:100%}nav a[href="#privacy"],nav a[href="#editor"],nav a[href="#shorts"]{display:block}}
+.steps{margin:0 0 22px;padding:0;list-style:none;counter-reset:s;display:grid;gap:16px}.steps li{counter-increment:s;padding-left:46px;position:relative;font-size:18px;color:var(--soft)}.steps li:before{content:counter(s);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#2a0603;font-weight:700;font-size:16px;line-height:30px;text-align:center}.steps b,.steps~p b{color:var(--ink)}.steps~p{margin:0 0 14px}
 .demo{margin-top:clamp(40px,5vw,68px)}.demo h3{font-size:clamp(23px,2.4vw,30px);line-height:1.15;letter-spacing:-.015em;margin-bottom:12px;text-wrap:balance}
 .film{display:block;width:100%;height:auto;background:#17181c}
 </style>
 </head>
 <body>
-<nav><b><a href="/">Clunky Lab</a> / <img src="favicon.png" alt="">CurtainCut</b><a href="#privacy">Recording</a><a href="#editor">Editor</a><a href="#captions">Captions</a><a href="#shorts">AI Shorts</a><a href="#install">Install</a><a href="#buy">$29</a></nav>
+<nav><b><a href="/">Clunky Lab</a> / <img src="favicon.png" alt="">CurtainCut</b><a href="#privacy">Recording</a><a href="#call">Calls</a><a href="#editor">Editor</a><a href="#captions">Captions</a><a href="#shorts">AI Shorts</a><a href="#install">Install</a><a href="#buy">$29</a></nav>
 <header class="band hero"><div class="in">
 <div class="top"><div>
 <p class="kicker">CurtainCut for Mac</p><h1>Record it.<br>Edit it.<br>Share it.</h1>
@@ -98,6 +99,18 @@ addEventListener('DOMContentLoaded',()=>{const o=new IntersectionObserver(l=>l.f
 <h3>Choose sound separately</h3><p>Keep the browser audio, lower the music and mute your chat app. Hiding a window doesn’t automatically mute it.</p>
 <h3>Clean up the recording</h3><p>Hide desktop files, the Dock or notifications.</p></div>
 <a href="select.png?v=2"><img class="shot" src="select.png?v=2" width="1128" height="818" alt="Five apps in the recording panel: Browser and Music are seen, Chat, Mail and Notes are hidden, Chat is muted and Music is turned down to 35 percent"></a></div></div></section>
+<section class="band" id="call" style="background:var(--panel)"><div class="in"><p class="kicker">Share in a call</p>
+<h2>In a call, share the Clean Feed window.</h2>
+<div class="two demo"><div><ol class="steps">
+<li>In CurtainCut, press <b>Start</b> next to Share in a call.</li>
+<li>In your call, choose <b>CurtainCut</b> as the microphone.</li>
+<li>Click share screen, then <b>Window</b>.</li>
+<li>Out of all the windows, pick <b>CurtainCut Clean Feed</b>.</li></ol>
+<p><b>Don’t pick Entire screen.</b> That shows everything, including the apps you hid.</p>
+<p>Turn off system audio sharing and noise cancellation in the call, so CurtainCut handles the sound.</p></div>
+<video class="shot film auto" controls muted loop playsinline preload="none" poster="demo-call.jpg" width="1600" height="900" aria-label="Silent demo: in a call’s share window, choosing Window, then CurtainCut Clean Feed out of six windows, then Share. The call sees the desktop without the hidden apps"><source src="demo-call.mp4" type="video/mp4"></video></div>
+<p class="fine">This is a drawing of a share window. Yours may look a little different, but the name to look for is the same.</p>
+</div></section>
 <section class="band" id="editor"><div class="in">
 <p class="kicker">Video editor</p><h2>Edit the whole video, start to finish.</h2>
 <p class="lead">Reorder scenes, trim pauses, remove silences and add transitions. Crop, zoom, change the speed, play a clip backwards or freeze a frame. Layer in text, images, video and music.</p>
