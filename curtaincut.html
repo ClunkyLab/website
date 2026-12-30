@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <title>CurtainCut for Mac</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Record selected Mac apps and windows, mix their audio and turn long videos into captioned clips with AI Shorts. Everything runs on your Mac.">
+<meta name="description" content="Record your Mac screen, edit the video, add captions and make Shorts in one app. Hide private windows and mix each app’s sound. Everything runs on your Mac.">
 <meta property="og:title" content="CurtainCut for Mac">
-<meta property="og:description" content="Record selected Mac apps and windows, mix their audio and turn long videos into captioned clips with AI Shorts.">
+<meta property="og:description" content="Record your Mac screen, edit the video, add captions and make Shorts in one app. Hide private windows and mix each app’s sound. Everything runs on your Mac.">
 <meta property="og:image" content="https://clunkylab.com/editor2.jpg">
 <meta property="og:url" content="https://clunkylab.com/curtaincut.html">
 <link rel="canonical" href="https://clunkylab.com/curtaincut.html">
@@ -63,16 +63,16 @@ footer{padding:30px max(5vw,18px);font-size:15px;color:var(--soft);display:flex;
 #shorts .shot{box-shadow:0 10px 34px #290b092b}#shorts h2,#privacy h2{max-width:26ch}
 nav{flex-wrap:wrap;gap:15px}nav b{flex-wrap:wrap}nav b img{width:28px}
 @media(max-width:820px){.flow,.feature{grid-template-columns:1fr;gap:22px}.flow img,.feature img{max-width:480px}.flow a:first-of-type img{max-width:250px}.top>img{width:86px}.top{gap:18px}.timeline{display:block;overflow:auto}.timeline img{max-width:none;width:820px}}
-@media(max-width:560px){nav b{width:100%}nav a[href="#privacy"],nav a[href="#shorts"]{display:block}}
+@media(max-width:560px){nav b{width:100%}nav a[href="#privacy"],nav a[href="#editor"],nav a[href="#shorts"]{display:block}}
 .film{display:block;width:100%;height:auto;background:#17181c}
 </style>
 </head>
 <body>
-<nav><b><a href="/">Clunky Lab</a> / <img src="favicon.png" alt="">CurtainCut</b><a href="#privacy">Selective recording</a><a href="#shorts">AI Shorts</a><a href="#editor">Editor</a><a href="#install">Install</a><a href="#buy">$29</a></nav>
+<nav><b><a href="/">Clunky Lab</a> / <img src="favicon.png" alt="">CurtainCut</b><a href="#privacy">Recording</a><a href="#editor">Editor</a><a href="#captions">Captions</a><a href="#shorts">AI Shorts</a><a href="#install">Install</a><a href="#buy">$29</a></nav>
 <header class="band hero"><div class="in">
 <div class="top"><div>
-<p class="kicker">CurtainCut for Mac</p><h1>Record only what you want. Turn it into Shorts.</h1>
-<p class="lead">Hide private windows and mute individual apps. Let AI Shorts find the moments worth sharing, then refine the cut on your Mac.</p>
+<p class="kicker">CurtainCut for Mac</p><h1>Record it.<br>Edit it.<br>Share it.</h1>
+<p class="lead">Make tutorials, demos, lessons and social videos in one Mac app. Record your screen without the private parts, edit it on a real timeline, add captions, and pull out Shorts when you want them.</p>
 <a class="get" href="#buy">Buy CurtainCut, $29</a>
 <p class="fine">Pay once. 14-day refunds. Version 1.0, 1.2 GB. Needs macOS 26 and an Apple silicon Mac.</p>
 <p class="fine">Your recordings stay on your Mac. No tracking, no ads, no account.</p>
@@ -81,6 +81,31 @@ nav{flex-wrap:wrap;gap:15px}nav b{flex-wrap:wrap}nav b img{width:28px}
 <p class="fine">App screens are real. The desktop, apps and people shown are made up.</p>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const f=document.getElementById('film');new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){f.play().catch(()=>{});o.disconnect()}},{threshold:.35}).observe(f)}</script>
 </div></header>
+<section class="band" id="all" style="background:var(--panel)"><div class="in"><h2>One app, from recording to finished video.</h2>
+<div class="list">
+<div><h3>Record</h3><p>Your screen, one window, your camera, your voice and the sound of each app.</p></div>
+<div><h3>Edit</h3><p>A full timeline with zooms, transitions, backdrops, music, color and voice-over.</p></div>
+<div><h3>Caption</h3><p>Automatic captions, made on your Mac, in 22 styles. Translate them too.</p></div>
+<div><h3>Explain</h3><p>Draw on the screen while you talk, point at things, and mark up screenshots.</p></div>
+<div><h3>Make Shorts</h3><p>Let AI find the best moments in a long video, or describe the one you want.</p></div>
+<div><h3>Export</h3><p>MP4, ProRes, GIF or WebM. Wide and vertical versions together.</p></div>
+</div></div></section>
+<section class="band light" id="privacy"><div class="in"><p class="kicker">Selective recording</p>
+<div class="feature"><div><h2>Show the demo. Keep your inbox open.</h2>
+<p style="margin-top:22px">Choose a display, a region or one window. If you’re switching between apps, exclude just the private windows. You can keep using them while you record.</p>
+<h3>Choose sound separately</h3><p>Keep the browser audio, lower the music and mute your chat app. Hiding a window doesn’t automatically mute it.</p>
+<h3>Clean up the recording</h3><p>Hide desktop files, the Dock or notifications. Here, the menu bar stays visible while the desktop files disappear.</p></div>
+<a href="select.png"><img class="shot" src="select.png" alt="Recording mixer with Desktop files hidden and Menu Bar visible"></a></div></div></section>
+<section class="band" id="editor"><div class="in">
+<p class="kicker">Video editor</p><h2>Edit the whole video, start to finish.</h2>
+<p class="lead">Reorder scenes, trim pauses, remove silences and add transitions. Crop, zoom or change playback speed. Layer in text, images and music.</p>
+<a href="editor1.jpg"><img class="shot" style="margin-top:32px" src="editor1.jpg" loading="lazy" alt="Landscape project with framing controls and a split timeline"></a>
+<div class="list">
+<div><h3>Camera and teleprompter</h3><p>Record just your camera or add a presenter inset. Replace your background and read your script while you speak.</p></div>
+<div><h3>Screenshot tools</h3><p>Cover sensitive details, copy text from an image or stitch together a scrolling capture.</p></div>
+<div><h3>Your recordings stay on your Mac</h3><p>Recording, captions and Shorts all run on your Mac. We don’t collect your videos, and nothing you make leaves your Mac unless you share it. <a href="privacy.html">Privacy</a></p></div></div></div></section>
+<section class="band" id="captions" style="background:var(--panel)"><div class="in two"><div><h2>Make captions your own.</h2><p class="lead">Start with automatic captions. Correct the wording, pick from 22 styles and adjust the font and motion.</p></div>
+<a href="editor2.jpg"><img src="editor2.jpg" class="shot" loading="lazy" alt="Caption styles beside the mountain preview"></a></div></section>
 <section class="band red" id="shorts"><div class="in">
 <p class="kicker">AI Shorts</p><h2>Find the story inside a long recording.</h2>
 <div class="flow"><div>
@@ -91,22 +116,6 @@ nav{flex-wrap:wrap;gap:15px}nav b{flex-wrap:wrap}nav b img{width:28px}
 <a class="timeline" href="timeline.png"><img class="shot" src="timeline.png" alt="Valley of Gold timeline with caption, title, video and audio tracks"></a>
 <p style="margin-top:20px">Fine-tune the timing, add music and check where social apps will put their buttons before you export.</p>
 </div></section>
-<section class="band light" id="privacy"><div class="in"><p class="kicker">Selective recording</p>
-<div class="feature"><div><h2>Show the demo. Keep your inbox open.</h2>
-<p style="margin-top:22px">Choose a display, a region or one window. If you’re switching between apps, exclude just the private windows. You can keep using them while you record.</p>
-<h3>Choose sound separately</h3><p>Keep the browser audio, lower the music and mute your chat app. Hiding a window doesn’t automatically mute it.</p>
-<h3>Clean up the recording</h3><p>Hide desktop files, the Dock or notifications. Here, the menu bar stays visible while the desktop files disappear.</p></div>
-<a href="select.png"><img class="shot" src="select.png" alt="Recording mixer with Desktop files hidden and Menu Bar visible"></a></div></div></section>
-<section class="band" id="editor"><div class="in">
-<p class="kicker">Video editor</p><h2>Shape the full recording, too.</h2>
-<p class="lead">Reorder scenes, trim pauses, remove silences and add transitions. Crop, zoom or change playback speed. Layer in text, images and music.</p>
-<a href="editor1.jpg"><img class="shot" style="margin-top:32px" src="editor1.jpg" loading="lazy" alt="Landscape project with framing controls and a split timeline"></a>
-<div class="list">
-<div><h3>Camera and teleprompter</h3><p>Record just your camera or add a presenter inset. Replace your background and read your script while you speak.</p></div>
-<div><h3>Screenshot tools</h3><p>Cover sensitive details, copy text from an image or stitch together a scrolling capture.</p></div>
-<div><h3>Your recordings stay on your Mac</h3><p>Recording, captions and Shorts all run on your Mac. We don’t collect your videos, and nothing you make leaves your Mac unless you share it. <a href="privacy.html">Privacy</a></p></div></div></div></section>
-<section class="band" style="background:var(--panel)"><div class="in two"><div><h2>Make captions your own.</h2><p class="lead">Start with automatic captions. Correct the wording, pick from 22 styles and adjust the font and motion.</p></div>
-<a href="editor2.jpg"><img src="editor2.jpg" class="shot" loading="lazy" alt="Caption styles beside the mountain preview"></a></div></section>
 <section class="band light" id="buy"><div class="in two">
 <div><h2>$29, once</h2><p style="margin-top:20px">You get the download and your licence key by email after buying. Payments are handled by Dodo Payments. Questions before you buy? Write to <a href="mailto:support@clunkylab.com">support@clunkylab.com</a>.</p></div>
 <div class="stack">
